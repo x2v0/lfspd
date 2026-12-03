@@ -1,4 +1,4 @@
-## Linux From Scratch PD [(russian)](README.ru.md)
+## Linux From Source Parallel Distributed [(russian)](README.ru.md)
 DeepSeek processed \*\*\*.ds.\*\*
 
 This is a set of Linux packages and scientific software for docker container. 
