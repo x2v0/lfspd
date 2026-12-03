@@ -1,4 +1,4 @@
-## Linux From Scratch PD
+## Linux From Source Parallel Distributed
 
 Это набор пакетов Linux и научного программного 
 обеспечения для Docker-контейнера. 
